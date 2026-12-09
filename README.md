@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `cadence` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # cadence
 
 **One-time TOTP verification — a 2FA code can't be replayed — proven both ways in CI.**
